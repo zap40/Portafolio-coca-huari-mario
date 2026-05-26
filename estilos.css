@@ -1,308 +1,536 @@
+/* ==========================================================================
+    1. RESET GENERAL Y VARIABLES (SISTEMA DE DISEÑO CYBERPUNK)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
 :root {
-    --bg-dark: #0b0f19;
-    --card-glass: rgba(20, 28, 47, 0.6);
-    --border-glass: rgba(255, 255, 255, 0.08);
-    --text-main: #f1f5f9;
+    --bg-dark: #0a0c10;
+    --cyber-neon: #00f0ff;
+    --cyber-pink: #ff0055;
+    --glass-bg: rgba(16, 20, 30, 0.6);
+    --glass-border: rgba(0, 240, 255, 0.15);
+    --text-main: #e2e8f0;
     --text-muted: #94a3b8;
-    
-    /* Paleta Futurista */
-    --neon-purple: #a855f7;
-    --neon-cyan: #06b6d4;
-    --neon-green: #10b981;
-    
-    --transition-cyber: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 body {
-    font-family: 'Segoe UI', system-ui, sans-serif;
     background-color: var(--bg-dark);
     color: var(--text-main);
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
     overflow-x: hidden;
-    position: relative;
+    /* Efecto sutil de iluminación de fondo en esquinas opuestas */
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 240, 255, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(255, 0, 55, 0.04) 0%, transparent 40%);
 }
 
-/* --- EFECTO AURORA DE FONDO --- */
-.aurora-bg {
+/* ==========================================================================
+    2. NAVBAR FLOTANTE TRANSMISIBLE
+   ========================================================================== */
+.navbar {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    overflow: hidden;
-    pointer-events: none;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 12, 16, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
 }
 
-.blob {
-    position: absolute;
-    width: 500px;
-    height: 500px;
-    background: radial-gradient(circle, rgba(168,85,247,0.15) 0%, rgba(0,0,0,0) 70%);
-    border-radius: 50%;
-    filter: blur(60px);
-}
-
-.blob-1 { top: -10%; left: -10%; background: radial-gradient(circle, rgba(6,182,212,0.18) 0%, rgba(0,0,0,0) 70%); }
-.blob-2 { bottom: -10%; right: -10%; }
-
-/* --- HEADER FUTURISTA --- */
-header {
-    text-align: center;
-    padding: 4rem 1rem 2rem 1rem;
-    position: relative;
-}
-
-.header-tag {
-    display: inline-block;
-    font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 3px;
-    color: var(--neon-cyan);
-    border: 1px solid var(--neon-cyan);
-    padding: 0.3rem 0.8rem;
-    border-radius: 4px;
-    margin-bottom: 1rem;
-    background: rgba(6, 182, 212, 0.05);
-}
-
-header h1 {
-    margin: 0;
-    font-size: 2.5rem;
-    font-weight: 800;
-    background: linear-gradient(to right, #fff, #94a3b8);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    letter-spacing: -1px;
-}
-
-.subtitle {
-    color: var(--text-muted);
-    font-size: 1.1rem;
-    margin-top: 0.5rem;
-}
-
-.container {
-    max-width: 1150px;
+.nav-container {
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 2rem 1rem;
-}
-
-/* --- PERFIL GLASSMORPHISM --- */
-.profile-card {
+    padding: 15px 20px;
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    background: var(--card-glass);
-    border-radius: 20px;
-    padding: 2.5rem;
-    border: 1px solid var(--border-glass);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--cyber-neon);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--cyber-neon);
+    text-shadow: 0 0 8px rgba(0, 240, 255, 0.5);
+}
+
+/* Botón de WhatsApp integrado en Navbar */
+.btn-whatsapp {
+    background: rgba(37, 211, 102, 0.15);
+    border: 1px solid #25d366;
+    padding: 8px 16px;
+    border-radius: 5px;
+    color: #25d366 !important;
+    transition: 0.3s all ease !important;
+}
+
+.btn-whatsapp:hover {
+    background: #25d366 !important;
+    color: #fff !important;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+}
+
+/* ==========================================================================
+    3. SECCIÓN SOBRE MÍ (HERO CARD - INGENIERÍA DE SISTEMAS)
+   ========================================================================== */
+.hero-section {
+    padding: 130px 20px 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
     backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    padding: 40px;
+    border-radius: 16px;
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-    margin-bottom: 4rem;
-    transition: var(--transition-cyber);
 }
 
-.profile-card:hover {
-    border-color: rgba(168, 85, 247, 0.3);
-    box-shadow: 0 12px 40px 0 rgba(168, 85, 247, 0.1);
-}
-
-.img-container {
+.hero-img-box {
     position: relative;
-    margin-bottom: 1.5rem;
+    flex-shrink: 0;
 }
 
 .profile-img {
-    width: 130px;
-    height: 130px;
+    width: 180px;
+    height: 180px;
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid rgba(255, 255, 255, 0.1);
-    padding: 4px;
-    transition: var(--transition-cyber);
+    border: 3px solid var(--cyber-neon);
+    position: relative;
+    z-index: 2;
 }
 
-.profile-card:hover .profile-img {
-    border-color: var(--neon-purple);
-    transform: rotate(3deg) scale(1.03);
-}
-
-.online-pulse {
+.glow-ring {
     position: absolute;
-    bottom: 10px;
-    right: 10px;
-    width: 14px;
-    height: 14px;
-    background-color: var(--neon-green);
+    top: -5px;
+    left: -5px;
+    width: 190px;
+    height: 190px;
     border-radius: 50%;
-    border: 3px solid var(--bg-dark);
-    box-shadow: 0 0 12px var(--neon-green);
+    border: 1px dashed var(--cyber-pink);
+    animation: rotateRing 20s linear infinite;
 }
 
-.role-badge {
-    display: inline-block;
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: var(--neon-purple);
-    letter-spacing: 1.5px;
-    margin-bottom: 0.5rem;
+@keyframes rotateRing {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
 }
 
-.profile-info h2 {
-    margin: 0 0 0.5rem 0;
-    font-size: 1.8rem;
+.hero-text {
+    flex-grow: 1;
 }
 
-.profile-info p {
-    margin: 0.4rem 0;
+.badge-uni {
+    background: rgba(255, 0, 85, 0.1);
+    color: var(--cyber-pink);
+    border: 1px solid rgba(255, 0, 85, 0.2);
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-top: 10px;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: var(--cyber-neon);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.bio {
     color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
-.profile-info strong {
-    color: #cbd5e1;
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    background: rgba(250, 250, 250, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.skill-tag i {
+    color: var(--cyber-neon);
+}
+
+/* ==========================================================================
+   4. LÍNEA DE TIEMPO VERTICAL (ESTRUCTURA DE UNA SOLA COLUMNA)
+   ========================================================================== */
+.timeline-section {
+    max-width: 900px;
+    margin: 40px auto 100px auto;
+    padding: 0 20px;
+}
+
+.section-title-container {
+    text-align: center;
+    margin-bottom: 60px;
 }
 
 .section-title {
-    font-size: 1.3rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: #cbd5e1;
-    margin-bottom: 2rem;
-    border-left: 3px solid var(--neon-cyan);
-    padding-left: 0.75rem;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #fff;
+    position: relative;
+    display: inline-block;
 }
 
-/* --- GRILLA Y TARJETAS NEÓN --- */
-.cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 2rem;
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 25%;
+    width: 50%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--cyber-neon), var(--cyber-pink));
 }
 
-.week-card {
-    background: var(--card-glass);
-    border-radius: 16px;
-    border: 1px solid var(--border-glass);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    overflow: hidden;
-    transition: var(--transition-cyber);
+.section-subtitle {
+    margin-top: 18px;
+    color: var(--text-muted);
+    font-size: 14px;
 }
 
-.week-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(6, 182, 212, 0.4);
-    box-shadow: 0 15px 30px -10px rgba(6, 182, 212, 0.2);
+.timeline-container {
+    position: relative;
+    padding-left: 35px;
 }
 
-.card-header {
-    padding: 1.5rem;
-    cursor: pointer;
+/* Línea de fondo vertical de la línea de tiempo */
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 5px;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--cyber-neon) 0%, var(--cyber-pink) 80%, transparent 100%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+/* Círculos con el número de semana de la línea de tiempo */
+.timeline-badge {
+    position: absolute;
+    left: -35px;
+    top: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    border: 2px solid var(--cyber-neon);
+    color: var(--cyber-neon);
+    font-size: 9px;
+    font-weight: 800;
     display: flex;
     align-items: center;
-    gap: 1rem;
-    user-select: none;
-    background: rgba(255, 255, 255, 0.01);
-    transition: var(--transition-cyber);
+    justify-content: center;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+    z-index: 5;
+    transition: 0.3s all ease;
 }
 
-.week-num {
-    font-size: 0.9rem;
-    font-weight: 800;
-    color: var(--neon-cyan);
-    background: rgba(6, 182, 212, 0.1);
-    padding: 0.2rem 0.5rem;
-    border-radius: 6px;
+.timeline-item:hover .timeline-badge {
+    border-color: var(--cyber-pink);
+    color: var(--cyber-pink);
+    box-shadow: 0 0 10px rgba(255, 0, 85, 0.4);
 }
 
-.week-title {
-    font-weight: 600;
-    font-size: 1.05rem;
-    color: #e2e8f0;
-    transition: var(--transition-cyber);
+/* Panel contenedor de información teórica */
+.timeline-panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.3s all ease;
+    backdrop-filter: blur(8px);
 }
 
-.card-header::after {
-    content: '+';
-    margin-left: auto;
-    font-size: 1.4rem;
-    color: var(--text-muted);
-    transition: var(--transition-cyber);
+.timeline-panel:hover {
+    transform: translateX(5px);
+    border-color: rgba(0, 240, 255, 0.3);
+    box-shadow: 0 5px 20px rgba(0, 240, 255, 0.08);
 }
 
-/* Estado Activo */
-.week-card.active {
-    background: rgba(20, 28, 47, 0.85);
-    border-color: var(--neon-purple);
-    box-shadow: 0 15px 35px -10px rgba(168, 85, 247, 0.25);
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 15px;
 }
 
-.week-card.active .week-title {
+.panel-header h3 {
+    font-size: 18px;
+    font-weight: 700;
     color: #fff;
 }
 
-.week-card.active .week-num {
-    color: var(--neon-purple);
-    background: rgba(168, 85, 247, 0.1);
+.tech-badge {
+    background: rgba(0, 240, 255, 0.08);
+    color: var(--cyber-neon);
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    padding: 3px 8px;
+    font-size: 11px;
+    border-radius: 4px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
-.week-card.active .card-header::after {
-    transform: rotate(135deg);
-    color: var(--neon-purple);
-}
-
-/* Lógica del acordeón suave */
-.card-body {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: var(--transition-cyber);
-}
-
-.week-card.active .card-body {
-    grid-template-rows: 1fr;
-}
-
-.card-content {
-    overflow: hidden;
-}
-
-.week-card.active .card-content {
-    padding: 0 1.5rem 1.5rem 1.5rem;
-}
-
-.badge.tech {
-    background: rgba(255, 255, 255, 0.05);
-    color: var(--text-main);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 0.25rem 0.6rem;
-    border-radius: 6px;
-    font-size: 0.7rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    display: inline-block;
-    margin-bottom: 0.75rem;
-}
-
-.card-content p {
-    margin: 0;
+.panel-body p {
     color: var(--text-muted);
-    font-size: 0.95rem;
+    font-size: 14.5px;
+    line-height: 1.6;
     text-align: justify;
 }
 
-/* --- RESPONSIVIDAD --- */
-@media (min-width: 768px) {
-    .profile-card {
-        flex-direction: row;
-        text-align: left;
-        gap: 2.5rem;
+/* ==========================================================================
+   5. ACORDEÓN INTERACTIVO DE PRÁCTICAS (ESCONDIDO POR DEFECTO)
+   ========================================================================== */
+.practice-accordion {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(0, 240, 255, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Cabecera / Disparador que controla la apertura */
+.accordion-trigger {
+    padding: 14px 18px;
+    list-style: none; /* Oculta la flecha nativa del navegador */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e2e8f0;
+    user-select: none;
+    transition: background 0.2s ease;
+}
+
+.accordion-trigger::-webkit-details-marker {
+    display: none; /* Oculta la flecha nativa en navegadores Safari */
+}
+
+.accordion-trigger:hover {
+    background: rgba(0, 240, 255, 0.05);
+    color: var(--cyber-neon);
+}
+
+/* Icono de flecha que rota */
+.accordion-trigger .arrow-icon {
+    font-size: 12px;
+    transition: transform 0.3s ease;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Estados cuando el Acordeón está abierto [open] */
+.practice-accordion[open] {
+    border-color: rgba(0, 240, 255, 0.4);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.05);
+}
+
+.practice-accordion[open] .accordion-trigger {
+    background: rgba(0, 240, 255, 0.03);
+    border-bottom: 1px solid rgba(0, 240, 255, 0.1);
+    color: var(--cyber-neon);
+}
+
+.practice-accordion[open] .arrow-icon {
+    transform: rotate(180deg);
+    color: var(--cyber-neon);
+}
+
+/* Contenedor interno colapsable */
+.accordion-content {
+    padding: 18px;
+    background: rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.4s ease-out;
+}
+
+.practice-desc {
+    font-size: 13.5px !important;
+    color: #94a3b8;
+    margin-bottom: 15px;
+    text-align: left !important;
+}
+
+/* Caja contenedora para las imágenes de evidencias */
+.img-container {
+    width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: #06080c;
+}
+
+.evidence-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.evidence-img:hover {
+    transform: scale(1.015);
+}
+
+/* Animación sutil de aparición para el despliegue del acordeón */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
     }
-    .img-container {
-        margin-bottom: 0;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   6. BOTONES DE ACCESO A REPOSITORIOS GITHUB (EVIDENCIAS DE CÓDIGO)
+   ========================================================================== */
+.repo-link-container {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.github-repo-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 240, 255, 0.05);
+    border: 1px solid var(--cyber-neon);
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: var(--cyber-neon);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s all ease;
+}
+
+.github-repo-btn:hover {
+    background: var(--cyber-neon);
+    color: var(--bg-dark);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   7. PIE DE PÁGINA (FOOTER ACADÉMICO)
+   ========================================================================== */
+.cyber-footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 12px;
+}
+
+/* ==========================================================================
+   8. MEDIA QUERIES (ADAPTABILIDAD RESPONSIVA PARA MÓVILES)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+    
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .glow-ring {
+        width: 160px;
+        height: 160px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .panel-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    
+    .nav-links {
+        gap: 15px;
+    }
+    
+    .nav-links a {
+        font-size: 13px;
+    }
+    
+    .skills-grid {
+        justify-content: center;
     }
 }
