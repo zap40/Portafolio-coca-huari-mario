@@ -1,17 +1,24 @@
-document.querySelectorAll('.week-card').forEach(card => {
-    const header = card.querySelector('.card-header');
+// Abrir y cerrar los acordeones de forma simple
+document.querySelectorAll('.practice-accordion').forEach(accordion => {
+    const trigger = accordion.querySelector('.accordion-trigger');
     
-    header.addEventListener('click', () => {
-        const isAlreadyActive = card.classList.contains('active');
-        
-        // Cierra cualquier otra tarjeta abierta de forma elegante
-        document.querySelectorAll('.week-card').forEach(otherCard => {
-            otherCard.classList.remove('active');
-        });
-        
-        // Abre la seleccionada si no estaba activa
-        if (!isAlreadyActive) {
-            card.classList.add('active');
+    trigger.addEventListener('click', () => {
+        // Si está abierto, lo cierra. Si está cerrado, lo abre
+        if (accordion.hasAttribute('open')) {
+            accordion.removeAttribute('open');
+        } else {
+            accordion.setAttribute('open', '');
+        }
+    });
+});
+
+// Scroll suave para los enlaces del menú
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const seccion = document.querySelector(this.getAttribute('href'));
+        if (seccion) {
+            seccion.scrollIntoView({ behavior: 'smooth' });
         }
     });
 });

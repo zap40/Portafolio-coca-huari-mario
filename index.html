@@ -11,7 +11,7 @@
 
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">MCH<span>.sys</span></a>
+            <a href="#" class="logo">MCH</a>
             <ul class="nav-links">
                 <li><a href="#about"><i class="fa-solid fa-user"></i> Sobre Mí</a></li>
                 <li><a href="#timeline"><i class="fa-solid fa-code"></i> Contenidos</a></li>
@@ -24,31 +24,43 @@
         <div class="hero-container">
             <div class="hero-img-box">
                 <img src="mario.jpg" alt="Mario Coca Huari" class="profile-img" onerror="this.src='https://via.placeholder.com/150'">
-                <div class="glow-ring"></div>
+                
             </div>
             <div class="hero-text">
                 <span class="badge-uni">UNCP | Facultad de Ingeniería de Sistemas</span>
-                <h1>Mario Coca Huari</h1>
+                <h1>Mario Maximo Coca Huari</h1>
                 <p class="subtitle">Estudiante de Ingeniería de Sistemas</p>
                 <p class="bio">
                     Apasionado por el desarrollo de software y la arquitectura de soluciones web interactivas. 
                     Actualmente cursando el IX ciclo, enfocado en dominar estándares Open Web Platform, 
                     lógica del lado del cliente, componentización avanzada y despliegue ágil en entornos de nube.
                 </p>
+                
                 <div class="skills-grid">
-                    <span class="skill-tag"><i class="fa-html5 fa-brands"></i> HTML5 / XML</span>
-                    <span class="skill-tag"><i class="fa-css3-alt fa-brands"></i> CSS3 Avanzado</span>
-                    <span class="skill-tag"><i class="fa-js fa-brands"></i> JavaScript / TS</span>
-                    <span class="skill-tag"><i class="fa-react fa-brands"></i> React Engine</span>
-                    <span class="skill-tag"><i class="fa-github fa-brands"></i> Git & GitHub</span>
+                    <button class="skill-tag" data-tooltip="Estándar esencial para estructurar aplicaciones web accesibles y marcado semántico avanzado basado en datos XML.">
+                        <i class="fa-brands fa-html5"></i> HTML5 / XML
+                    </button>
+                    <button class="skill-tag" data-tooltip="Diseño responsivo fluido, Grid, Flexbox, variables CSS y animaciones de rendimiento gráfico.">
+                        <i class="fa-brands fa-css3-alt"></i> CSS3
+                    </button>
+                    <button class="skill-tag" data-tooltip="Lógica imperativa y tipado estático seguro para construir componentes escalables y controlar el ciclo de ejecución de la app.">
+                        <i class="fa-brands fa-js"></i> JavaScript
+                    </button>
+                    <button class="skill-tag" data-tooltip="Desarrollo SPA moderno mediante Virtual DOM, reconciliación asíncrona optimizada y gestión eficiente de estados globales.">
+                        <i class="fa-brands fa-react"></i> React Engine
+                    </button>
+                    <button class="skill-tag" data-tooltip="Control de versiones distribuido bajo Git y flujos CI/CD integrados para despliegue continuo en entornos cloud.">
+                        <i class="fa-brands fa-github"></i> Git & GitHub
+                    </button>
                 </div>
+
             </div>
         </div>
     </header>
 
     <main id="timeline" class="timeline-section">
         <div class="section-title-container">
-            <h2 class="section-title">TIMELINE DE CONTENIDOS Y EVIDENCIAS</h2>
+            <h2 class="section-title">CONTENIDOS Y EVIDENCIAS</h2>
             <p class="section-subtitle">Evidencias teóricas y prácticas de laboratorio estructuradas de acuerdo al avance oficial de la Unidad I.</p>
         </div>
 
@@ -183,7 +195,7 @@
                                 <i class="fa-solid fa-chevron-down arrow-icon"></i>
                             </summary>
                             <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Construcción grupal de un Panel de Métricas Académicas structured mediante componentes fuertemente anidados en React utilizando sintaxis JSX. Implementación de un flujo de datos unidireccional estricto mediante Props inmutables y Children para composición visual, aplicando CSS Modules con hashes únicos para evitar colisiones globales de diseño.</p>
+                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Construcción grupal de un Panel de Métricas Académicas estructurado mediante componentes fuertemente anidados en React utilizando sintaxis JSX. Implementación de un flujo de datos unidireccional estricto mediante Props inmutables y Children para composición visual, aplicando CSS Modules con hashes únicos para evitar colisiones globales de diseño.</p>
                                 <div class="img-container">
                                     <img src="semana5.png" alt="Evidencia Semana 5" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana5.png'">
                                 </div>
@@ -257,10 +269,9 @@
         </div>
     </main>
 
-    <footer class="cyber-footer">
-        <p>&copy; 2026 Mario Coca Huari - Ingeniería de Sistemas UNCP. Todos los derechos reservados.</p>
+    <footer class="main-footer">
+        <p>&copy; 2026 Mario Coca Huari. Desarrollado con HTML5, CSS3 Avanzado y React Engine Patterns.</p>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>
