@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Semana 13 del portafolio de Desarrollo de Aplicaciones Web de Mario Coca Huari.">
+  <title>Semana 13 · Diseño de APIs RESTful | Mario Coca Huari</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="top-nav">
+      <a href="index.html" class="logo" aria-label="Ir al inicio">MCH</a>
+      <ul class="nav-links">
+        <li><a href="index.html#perfil"><i class="fa-solid fa-user"></i> Mi perfil</a></li>
+        <li><a href="index.html#herramientas"><i class="fa-solid fa-toolbox"></i> Herramientas</a></li>
+        <li><a href="https://wa.me/51913820804?text=Hola%20Mario%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contacto</a></li>
+      </ul>
+    </div>
+    <div class="week-nav" aria-label="Navegación por semanas">
+      <span class="week-nav-label">Semanas</span>
+      <ul class="week-links"><li><a href="semana-01.html">S01</a></li><li><a href="semana-02.html">S02</a></li><li><a href="semana-03.html">S03</a></li><li><a href="semana-04.html">S04</a></li><li><a href="semana-05.html">S05</a></li><li><a href="semana-06.html">S06</a></li><li><a href="semana-07.html">S07</a></li><li><a href="semana-09.html">S09</a></li><li><a href="semana-10.html">S10</a></li><li><a href="semana-11.html">S11</a></li><li><a href="semana-12.html">S12</a></li><li><a href="semana-13.html" aria-current="page">S13</a></li><li><a href="semana-14.html">S14</a></li><li><a href="semana-15.html">S15</a></li></ul>
+    </div>
+  </div>
+</nav>
+<main class="week-page">
+  <div class="page-breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Semana 13</span></div>
+  <header class="week-hero">
+    <span class="badge-uni">Unidad II · Fullstack</span>
+    <p class="week-number">SEMANA 13</p>
+    <h1>Diseño de APIs RESTful</h1>
+    <p class="week-summary">Diseño APIs interoperables para exponer datos de forma clara, paginada y segura.</p>
+    <div class="week-meta"><span><i class="fa-solid fa-chart-line"></i> Avance del sílabo: 84%</span><span><i class="fa-solid fa-book-open"></i> Desarrollo de Aplicaciones Web · 2026-I</span></div>
+  </header>
+  <div class="week-columns">
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-layer-group"></i><h2>Contenidos trabajados</h2></div>
+<ul class="topic-list"><li><i class="fa-solid fa-check"></i><div><strong>REST, HATEOAS y serialización</strong><p>Se convierten modelos en respuestas JSON consistentes y se diseñan recursos que pueden ser descubiertos mediante enlaces y convenciones claras.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>Filtrado, paginación y límites de uso</strong><p>Se evita devolver una colección completa de una sola vez. Los parámetros de búsqueda, páginas y límites reducen carga y mejoran la experiencia.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>Routers, vistas, AJAX, CSRF y CORS</strong><p>Se conectan rutas automáticas con vistas de API y se prueban solicitudes desde el frontend, considerando protección CSRF y permisos CORS.</p></div></li></ul>
+    </section>
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-flask"></i><h2>Laboratorio y evidencia</h2></div>
+      <p>Laboratorio 13 · Desarrollo de un sistema web backend con API REST.</p>
+      <div class="lab-explanation"><h3>Cómo se trabajó</h3><p>Se publica un endpoint REST y se prueba con Postman. Se verifican métodos GET, POST, PUT y DELETE, códigos de estado, validaciones, respuestas de error y consumo desde una interfaz web.</p></div>
+    </section>
+  </div>
+ <section class="expanded-description">
+    <div class="card-heading"><i class="fa-solid fa-book-open-reader"></i><h2>Desarrollo ampliado</h2></div>
+    <p>Una API RESTful expone recursos mediante URLs y métodos HTTP previsibles. Aquí explico cómo serializar modelos, organizar viewsets y routers, filtrar resultados y paginar respuestas para no enviar datos innecesarios. También considero CORS, CSRF y las pruebas desde Postman o el navegador para comprobar códigos de estado, mensajes de error y formatos JSON.</p>
+  </section>
+  <section class="code-card">
+    <div class="card-heading"><i class="fa-solid fa-terminal"></i><h2>Código clave y puesta en marcha</h2></div>
+    <p class="code-caption">Ejemplo orientativo para documentar la práctica o levantar un proyecto equivalente.</p>
+    <pre class="code-block"><code>python -m pip install djangorestframework
+
+from rest_framework.viewsets import ModelViewSet
+class ProductoViewSet(ModelViewSet):
+    queryset = Producto.objects.all()
+    serializer_class = ProductoSerializer</code></pre>
+    <div class="run-command"><i class="fa-solid fa-play"></i><span><strong>Cómo levantarlo:</strong> Levanta Django y prueba los endpoints desde el navegador o Postman.</span></div>
+  </section>
+  <section class="reflection-card"><i class="fa-solid fa-lightbulb"></i><div><h2>Mi reflexión</h2><p>Esta semana conecta la teoría con una evidencia concreta de mi proceso. Aquí registraré qué problema resolví, qué decisión técnica tomé y qué debo mejorar en la siguiente práctica.</p></div></section>
+  <nav class="week-pagination" aria-label="Cambiar de semana"><a href="semana-12.html"><i class="fa-solid fa-arrow-left"></i> Semana anterior</a><a href="semana-14.html">Semana siguiente <i class="fa-solid fa-arrow-right"></i></a></nav>
+</main>
+<footer class="main-footer"><p>&copy; 2026 Mario Coca Huari · Portafolio educativo de Desarrollo de Aplicaciones Web</p></footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Semana 09 del portafolio de Desarrollo de Aplicaciones Web de Mario Coca Huari.">
+  <title>Semana 09 · Tecnología web backend | Mario Coca Huari</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="top-nav">
+      <a href="index.html" class="logo" aria-label="Ir al inicio">MCH</a>
+      <ul class="nav-links">
+        <li><a href="index.html#perfil"><i class="fa-solid fa-user"></i> Mi perfil</a></li>
+        <li><a href="index.html#herramientas"><i class="fa-solid fa-toolbox"></i> Herramientas</a></li>
+        <li><a href="https://wa.me/51913820804?text=Hola%20Mario%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contacto</a></li>
+      </ul>
+    </div>
+    <div class="week-nav" aria-label="Navegación por semanas">
+      <span class="week-nav-label">Semanas</span>
+      <ul class="week-links"><li><a href="semana-01.html">S01</a></li><li><a href="semana-02.html">S02</a></li><li><a href="semana-03.html">S03</a></li><li><a href="semana-04.html">S04</a></li><li><a href="semana-05.html">S05</a></li><li><a href="semana-06.html">S06</a></li><li><a href="semana-07.html">S07</a></li><li><a href="semana-09.html" aria-current="page">S09</a></li><li><a href="semana-10.html">S10</a></li><li><a href="semana-11.html">S11</a></li><li><a href="semana-12.html">S12</a></li><li><a href="semana-13.html">S13</a></li><li><a href="semana-14.html">S14</a></li><li><a href="semana-15.html">S15</a></li></ul>
+    </div>
+  </div>
+</nav>
+<main class="week-page">
+  <div class="page-breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Semana 09</span></div>
+  <header class="week-hero">
+    <span class="badge-uni">Unidad II · Fullstack</span>
+    <p class="week-number">SEMANA 09</p>
+    <h1>Tecnología web backend</h1>
+    <p class="week-summary">Inicio la Unidad II entendiendo cómo se organizan los servidores y las aplicaciones del lado servidor.</p>
+    <div class="week-meta"><span><i class="fa-solid fa-chart-line"></i> Avance del sílabo: —</span><span><i class="fa-solid fa-book-open"></i> Desarrollo de Aplicaciones Web · 2026-I</span></div>
+  </header>
+  <div class="week-columns">
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-layer-group"></i><h2>Contenidos trabajados</h2></div>
+<ul class="topic-list"><li><i class="fa-solid fa-check"></i><div><strong>Arquitectura de aplicaciones web</strong><p>Se separan cliente, servidor, base de datos y red. Se sigue una petición desde el navegador hasta la respuesta para entender dónde vive cada responsabilidad.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>Servidores web y Server Side</strong><p>El servidor recibe una URL, ejecuta la lógica correspondiente y devuelve HTML o JSON. Se revisan puertos, rutas, archivos públicos y configuración del entorno.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>PHP, JSP y despliegue</strong><p>Se comparan dos tecnologías de servidor mediante páginas dinámicas y una estructura de despliegue. Se prueba la aplicación localmente antes de publicarla.</p></div></li></ul>
+    </section>
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-flask"></i><h2>Laboratorio y evidencia</h2></div>
+      <p>Laboratorio 09 · Despliegue de aplicaciones web backend con PHP y JSP.</p>
+      <div class="lab-explanation"><h3>Cómo se trabajó</h3><p>Se configura un servidor local y se comprueba el ciclo petición-respuesta. La práctica se trabaja creando una ruta, procesando datos en el servidor, mostrando una respuesta y revisando los errores desde la consola y los registros.</p></div>
+    </section>
+  </div>
+ <section class="expanded-description">
+    <div class="card-heading"><i class="fa-solid fa-book-open-reader"></i><h2>Desarrollo ampliado</h2></div>
+    <p>Esta semana marca el paso del navegador al servidor. Analizo cómo una petición llega al servidor web, cómo se procesa una ruta y cómo se devuelve una respuesta HTML o JSON. Comparo el modelo de ejecución de PHP con JSP y documento la importancia de separar presentación, lógica y configuración. También dejo preparado el procedimiento de despliegue para repetir la práctica en un entorno local.</p>
+  </section>
+  <section class="code-card">
+    <div class="card-heading"><i class="fa-solid fa-terminal"></i><h2>Código clave y puesta en marcha</h2></div>
+    <p class="code-caption">Ejemplo orientativo para documentar la práctica o levantar un proyecto equivalente.</p>
+    <pre class="code-block"><code>php -S localhost:8000 -t public
+
+# Para un proyecto JSP/Servlet
+mvn clean package
+mvn tomcat7:run</code></pre>
+    <div class="run-command"><i class="fa-solid fa-play"></i><span><strong>Cómo levantarlo:</strong> Abre http://localhost:8000 o el puerto configurado por Tomcat.</span></div>
+  </section>
+  <section class="reflection-card"><i class="fa-solid fa-lightbulb"></i><div><h2>Mi reflexión</h2><p>Esta semana conecta la teoría con una evidencia concreta de mi proceso. Aquí registraré qué problema resolví, qué decisión técnica tomé y qué debo mejorar en la siguiente práctica.</p></div></section>
+  <nav class="week-pagination" aria-label="Cambiar de semana"><a href="semana-07.html"><i class="fa-solid fa-arrow-left"></i> Semana anterior</a><a href="semana-10.html">Semana siguiente <i class="fa-solid fa-arrow-right"></i></a></nav>
+</main>
+<footer class="main-footer"><p>&copy; 2026 Mario Coca Huari · Portafolio educativo de Desarrollo de Aplicaciones Web</p></footer>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Semana 14 del portafolio de Desarrollo de Aplicaciones Web de Mario Coca Huari.">
+  <title>Semana 14 · Microservicios en Django | Mario Coca Huari</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="top-nav">
+      <a href="index.html" class="logo" aria-label="Ir al inicio">MCH</a>
+      <ul class="nav-links">
+        <li><a href="index.html#perfil"><i class="fa-solid fa-user"></i> Mi perfil</a></li>
+        <li><a href="index.html#herramientas"><i class="fa-solid fa-toolbox"></i> Herramientas</a></li>
+        <li><a href="https://wa.me/51913820804?text=Hola%20Mario%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contacto</a></li>
+      </ul>
+    </div>
+    <div class="week-nav" aria-label="Navegación por semanas">
+      <span class="week-nav-label">Semanas</span>
+      <ul class="week-links"><li><a href="semana-01.html">S01</a></li><li><a href="semana-02.html">S02</a></li><li><a href="semana-03.html">S03</a></li><li><a href="semana-04.html">S04</a></li><li><a href="semana-05.html">S05</a></li><li><a href="semana-06.html">S06</a></li><li><a href="semana-07.html">S07</a></li><li><a href="semana-09.html">S09</a></li><li><a href="semana-10.html">S10</a></li><li><a href="semana-11.html">S11</a></li><li><a href="semana-12.html">S12</a></li><li><a href="semana-13.html">S13</a></li><li><a href="semana-14.html" aria-current="page">S14</a></li><li><a href="semana-15.html">S15</a></li></ul>
+    </div>
+  </div>
+</nav>
+<main class="week-page">
+  <div class="page-breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Semana 14</span></div>
+  <header class="week-hero">
+    <span class="badge-uni">Unidad II · Fullstack</span>
+    <p class="week-number">SEMANA 14</p>
+    <h1>Microservicios en Django</h1>
+    <p class="week-summary">Analizo cómo separar capacidades en microservicios y cómo desplegarlos con herramientas de contenedores.</p>
+    <div class="week-meta"><span><i class="fa-solid fa-chart-line"></i> Avance del sílabo: 90%</span><span><i class="fa-solid fa-book-open"></i> Desarrollo de Aplicaciones Web · 2026-I</span></div>
+  </header>
+  <div class="week-columns">
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-layer-group"></i><h2>Contenidos trabajados</h2></div>
+<ul class="topic-list"><li><i class="fa-solid fa-check"></i><div><strong>Arquitectura y comunicación entre microservicios</strong><p>Cada servicio tiene una responsabilidad concreta y se comunica mediante HTTP o mensajes. Se documentan contratos para evitar dependencias ocultas.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>Bases de datos y protección de servicios</strong><p>Se decide qué datos pertenece a cada servicio y se protegen credenciales, endpoints y comunicaciones mediante configuración segura.</p></div></li><li><i class="fa-solid fa-check"></i><div><strong>Docker, Kubernetes, monitoreo y escalado</strong><p>Los contenedores reproducen el entorno; la orquestación permite reiniciar, escalar y observar los servicios cuando crece la demanda.</p></div></li></ul>
+    </section>
+    <section class="content-card">
+      <div class="card-heading"><i class="fa-solid fa-flask"></i><h2>Laboratorio y evidencia</h2></div>
+      <p>Actividad · Diseño, consumo y despliegue de un microservicio.</p>
+      <div class="lab-explanation"><h3>Cómo se trabajó</h3><p>Se levanta una arquitectura pequeña con dos servicios y se comprueba su comunicación. La práctica se trabaja revisando logs, variables de entorno, puertos publicados y respuestas cuando un servicio no está disponible.</p></div>
+    </section>
+  </div>
+ <section class="expanded-description">
+    <div class="card-heading"><i class="fa-solid fa-book-open-reader"></i><h2>Desarrollo ampliado</h2></div>
+    <p>Los microservicios separan una solución grande en servicios con responsabilidades acotadas. Documento cómo se comunican, qué datos administra cada servicio y por qué Docker ayuda a reproducir el entorno. La configuración de Docker Compose sirve para ejecutar varios componentes, mientras que Kubernetes aparece como referencia para escalar, monitorear y mantener disponibles los servicios.</p>
+  </section>
+  <section class="code-card">
+    <div class="card-heading"><i class="fa-solid fa-terminal"></i><h2>Código clave y puesta en marcha</h2></div>
+    <p class="code-caption">Ejemplo orientativo para documentar la práctica o levantar un proyecto equivalente.</p>
+    <pre class="code-block"><code>docker compose up --build
+
+# Revisar servicios activos
+docker compose ps</code></pre>
+    <div class="run-command"><i class="fa-solid fa-play"></i><span><strong>Cómo levantarlo:</strong> Consulta el puerto publicado por cada servicio en docker-compose.yml.</span></div>
+  </section>
+  <section class="reflection-card"><i class="fa-solid fa-lightbulb"></i><div><h2>Mi reflexión</h2><p>Esta semana conecta la teoría con una evidencia concreta de mi proceso. Aquí registraré qué problema resolví, qué decisión técnica tomé y qué debo mejorar en la siguiente práctica.</p></div></section>
+  <nav class="week-pagination" aria-label="Cambiar de semana"><a href="semana-13.html"><i class="fa-solid fa-arrow-left"></i> Semana anterior</a><a href="semana-15.html">Semana siguiente <i class="fa-solid fa-arrow-right"></i></a></nav>
+</main>
+<footer class="main-footer"><p>&copy; 2026 Mario Coca Huari · Portafolio educativo de Desarrollo de Aplicaciones Web</p></footer>
+</body>
+</html>

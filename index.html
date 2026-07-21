@@ -1,277 +1,51 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio DAW | Mario Coca Huari</title>
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio educativo de Mario Maximo Coca Huari, estudiante de Ingeniería de Sistemas en la UNCP.">
+  <meta property="og:title" content="Portafolio DAW · Mario Coca Huari">
+  <meta property="og:description" content="Perfil, herramientas y proceso de aprendizaje en Desarrollo de Aplicaciones Web.">
+  <title>Portafolio DAW | Mario Coca Huari</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">MCH</a>
-            <ul class="nav-links">
-                <li><a href="#about"><i class="fa-solid fa-user"></i> Sobre Mí</a></li>
-                <li><a href="#timeline"><i class="fa-solid fa-code"></i> Contenidos</a></li>
-                <li><a href="https://wa.me/51913820804?text=Hola%20Mario,%20vi%20tu%20portafolio%20web" target="_blank" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contáctame</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <header id="about" class="hero-section">
-        <div class="hero-container">
-            <div class="hero-img-box">
-                <img src="mario.jpg" alt="Mario Coca Huari" class="profile-img" onerror="this.src='https://via.placeholder.com/150'">
-                
-            </div>
-            <div class="hero-text">
-                <span class="badge-uni">UNCP | Facultad de Ingeniería de Sistemas</span>
-                <h1>Mario Maximo Coca Huari</h1>
-                <p class="subtitle">Estudiante de Ingeniería de Sistemas</p>
-                <p class="bio">
-                    Apasionado por el desarrollo de software y la arquitectura de soluciones web interactivas. 
-                    Actualmente cursando el IX ciclo, enfocado en dominar estándares Open Web Platform, 
-                    lógica del lado del cliente, componentización avanzada y despliegue ágil en entornos de nube.
-                </p>
-                
-                <div class="skills-grid">
-                    <button class="skill-tag" data-tooltip="Estándar esencial para estructurar aplicaciones web accesibles y marcado semántico avanzado basado en datos XML.">
-                        <i class="fa-brands fa-html5"></i> HTML5 / XML
-                    </button>
-                    <button class="skill-tag" data-tooltip="Diseño responsivo fluido, Grid, Flexbox, variables CSS y animaciones de rendimiento gráfico.">
-                        <i class="fa-brands fa-css3-alt"></i> CSS3
-                    </button>
-                    <button class="skill-tag" data-tooltip="Lógica imperativa y tipado estático seguro para construir componentes escalables y controlar el ciclo de ejecución de la app.">
-                        <i class="fa-brands fa-js"></i> JavaScript
-                    </button>
-                    <button class="skill-tag" data-tooltip="Desarrollo SPA moderno mediante Virtual DOM, reconciliación asíncrona optimizada y gestión eficiente de estados globales.">
-                        <i class="fa-brands fa-react"></i> React Engine
-                    </button>
-                    <button class="skill-tag" data-tooltip="Control de versiones distribuido bajo Git y flujos CI/CD integrados para despliegue continuo en entornos cloud.">
-                        <i class="fa-brands fa-github"></i> Git & GitHub
-                    </button>
-                </div>
-
-            </div>
-        </div>
-    </header>
-
-    <main id="timeline" class="timeline-section">
-        <div class="section-title-container">
-            <h2 class="section-title">CONTENIDOS Y EVIDENCIAS</h2>
-            <p class="section-subtitle">Evidencias teóricas y prácticas de laboratorio estructuradas de acuerdo al avance oficial de la Unidad I.</p>
-        </div>
-
-        <div class="timeline-container">
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S01</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Fundamentos y Arquitectura Tecnológica Web</h3>
-                        <span class="tech-badge">Arquitectura</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Exploración y desglose de las diferencias críticas entre sistemas web, aplicaciones, sitios y páginas web estáticas. Análisis profundo de la infraestructura de red subyacente para el renderizado, abarcando la resolución de nombres vía DNS, el establecimiento de conexiones confiables con el protocolo TCP/IP, y el ciclo de vida de las peticiones mediante HTTP.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Funcionamiento de la Web</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Elaboración de una infografía técnica avanzada detallando el flujo de una petición HTTP, la resolución de nombres en servidores DNS y el transporte de datagramas con el protocolo TCP/IP. Configuración del entorno base en Visual Studio Code.</p>
-                                <div class="img-container">
-                                    <img src="web.png" alt="Evidencia Funcionamiento Web" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+web.png'">
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S02</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Maquetación Estructurada y Hojas de Estilo (DOM)</h3>
-                        <span class="tech-badge">HTML5 / XML / CSS3</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Construcción semántica estructurada bajo estándares Open Web Platform. Comprensión minuciosa del árbol de nodos DOM, ciclos de vida de renderizado y diseño responsivo fluido utilizando herramientas modernas de CSS3.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Maquetación Semántica y Accesibilidad</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Implementación grupal de una estructura HTML5 semántica pura enriquecida con atributos de accesibilidad ARIA. Construcción de un layout híbrido acoplando CSS Grid y Flexbox mediante propiedades fluidas (clamp() y calc()), adaptabilidad con Container Queries y auditoría estricta con validadores W3C, WAVE y Lighthouse (Meta >=90 en SEO y Accesibilidad).</p>
-                                <div class="img-container">
-                                    <img src="semana2.png" alt="Evidencia Semana 2" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana2.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/desarrollo-web-semana-2.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S03</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Frameworks y Librerías de Estilos Avanzadas</h3>
-                        <span class="tech-badge">Bootstrap & Tailwind</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Aceleración del desarrollo de interfaces mediante arquitecturas basadas en componentes y estilos utility-first, contrastando patrones y mitigando colisiones de especificidad CSS.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Integración Híbrida Bootstrap & Tailwind</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Desarrollo comparativo de una interfaz responsiva integrada por elementos de aplicación (badges, dropdowns, cards y formularios). Maquetación estructural ágil utilizando el Grid System de Bootstrap 5 combinado con capas complejas de utilitarios gráficos de Tailwind CSS para el control preciso de tipografías adaptativas, espaciados dinámicos y variantes de estado.</p>
-                                <div class="img-container">
-                                    <img src="semana3.png" alt="Evidencia Semana 3" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana3.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/desarrollo-web--semana-3.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S04</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Lógica del Cliente y Animaciones</h3>
-                        <span class="tech-badge">JS / TS / Canvas</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Inyección de interactividad asíncrona mediante motores JavaScript (ES6+) y TypeScript. Manipulación imperativa y dinámica del DOM y análisis técnico de ciclos de ejecución del navegador.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Manipulación del DOM y Canvas API</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Programación de lógica interactiva del lado del cliente encapsulando estados seguros mediante Closures y Expresiones de Función Autoinvocadas (IIFE). Construcción de un sistema gráfico animado interactivo usando HTML5 Canvas API optimizado mediante requestAnimationFrame para asegurar renderizados a 60 FPS estables sin fugas de memoria.</p>
-                                <div class="img-container">
-                                    <img src="semana4.png" alt="Evidencia Semana 4" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana4.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/desarrollo-web-semana-4.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S05</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Frameworks JS y Componentización</h3>
-                        <span class="tech-badge">React Engine / CSR</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Migración de maquetación estática a arquitecturas web SPA modernas basadas enteramente en Client Side Rendering (CSR) con empaquetamiento optimizado mediante Vite.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Panel Reactivo y Arquitectura CSR</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Construcción grupal de un Panel de Métricas Académicas estructurado mediante componentes fuertemente anidados en React utilizando sintaxis JSX. Implementación de un flujo de datos unidireccional estricto mediante Props inmutables y Children para composición visual, aplicando CSS Modules con hashes únicos para evitar colisiones globales de diseño.</p>
-                                <div class="img-container">
-                                    <img src="semana5.png" alt="Evidencia Semana 5" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana5.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/semana-5-practica-1.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S06</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Interactividad Compleja y Consumo Asíncrono</h3>
-                        <span class="tech-badge">SPA / Axios / APIs</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Consumo eficiente de datos estructurados persistentes integrando operaciones asíncronas en arquitecturas reactivas complejas de una sola página.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Consumo Asíncrono de REST APIs con Axios</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Desarrollo de una SPA interactiva enlazada a una API REST externa de pruebas mediante bloques asíncronos de JavaScript (Async/Await y la librería Axios). Programación avanzada de eventos del navegador, enrutamiento dinámico con react-router-dom, captura segura en formularios reactivos y lógica de renderizado condicional/iterativo.</p>
-                                <div class="img-container">
-                                    <img src="semana6.png" alt="Evidencia Semana 6" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana6.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/semana-6-practica-1.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-badge">S07</div>
-                <div class="timeline-panel">
-                    <div class="panel-header">
-                        <h3>Gestión de Estado Centralizado</h3>
-                        <span class="tech-badge">Hooks & Performance</span>
-                    </div>
-                    <div class="panel-body">
-                        <p>Control avanzado del ciclo de vida y optimizaciones complejas de rendimiento de renderizado en aplicaciones a gran escala.</p>
-                        
-                        <details class="practice-accordion">
-                            <summary class="accordion-trigger">
-                                <span><i class="fa-solid fa-flask"></i> Ver Laboratorio: Control de Estado y React Hooks Avanzados</span>
-                                <i class="fa-solid fa-chevron-down arrow-icon"></i>
-                            </summary>
-                            <div class="accordion-content">
-                                <p class="practice-desc"><strong>Resumen de Laboratorio:</strong> Centralización de estados globales y efectos locales acoplando Hooks fundamentales (useState, useEffect, useContext y useRef). Optimización técnica del árbol de renderizado inyectando useReducer para lógica compleja de datos, y useMemo/useCallback junto a Hooks personalizados para evitar re-renderizados innecesarios auditados bajo la herramienta React DevTools Profiler.</p>
-                                <div class="img-container">
-                                    <img src="semana7.png" alt="Evidencia Semana 7" class="evidence-img" onerror="this.src='https://via.placeholder.com/800x450/10141e/00f0ff?text=Evidencia:+semana7.png'">
-                                </div>
-                                <div class="repo-link-container">
-                                    <a href="https://github.com/zap40/semana-7-practica-1-.git" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Código en GitHub</a>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <footer class="main-footer">
-        <p>&copy; 2026 Mario Coca Huari. Desarrollado con HTML5, CSS3 Avanzado y React Engine Patterns.</p>
-    </footer>
-
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="top-nav">
+      <a href="index.html" class="logo" aria-label="Ir al inicio">MCH</a>
+      <ul class="nav-links">
+        <li><a href="#perfil"><i class="fa-solid fa-user"></i> Mi perfil</a></li>
+        <li><a href="#herramientas"><i class="fa-solid fa-toolbox"></i> Herramientas</a></li>
+        <li><a href="https://wa.me/51913820804?text=Hola%20Mario%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contacto</a></li>
+      </ul>
+    </div>
+    <div class="week-nav" aria-label="Navegación por semanas">
+      <span class="week-nav-label">Semanas</span>
+      <ul class="week-links"><li><a href="semana-01.html">S01</a></li><li><a href="semana-02.html">S02</a></li><li><a href="semana-03.html">S03</a></li><li><a href="semana-04.html">S04</a></li><li><a href="semana-05.html">S05</a></li><li><a href="semana-06.html">S06</a></li><li><a href="semana-07.html">S07</a></li><li><a href="semana-09.html">S09</a></li><li><a href="semana-10.html">S10</a></li><li><a href="semana-11.html">S11</a></li><li><a href="semana-12.html">S12</a></li><li><a href="semana-13.html">S13</a></li><li><a href="semana-14.html">S14</a></li><li><a href="semana-15.html">S15</a></li></ul>
+    </div>
+  </div>
+</nav>
+<header id="perfil" class="hero-section">
+  <div class="hero-container">
+    <div class="hero-img-box"><img src="mario.jpg" alt="Mario Coca Huari" class="profile-img" width="320" height="320"></div>
+    <div class="hero-text">
+      <span class="badge-uni">UNCP · Facultad de Ingeniería de Sistemas · IX ciclo</span>
+      <p class="eyebrow">PORTAFOLIO EDUCATIVO · 2026-I</p>
+      <h1>Mario Maximo Coca Huari</h1>
+      <p class="subtitle">Estudiante de Ingeniería de Sistemas</p>
+      <p class="bio">Soy estudiante del IX ciclo de Ingeniería de Sistemas en la Universidad Nacional del Centro del Perú. En este portafolio documento mi proceso de aprendizaje en Desarrollo de Aplicaciones Web: desde los fundamentos frontend hasta la construcción de soluciones fullstack.</p>
+      <div class="hero-actions"><a class="primary-action" href="#herramientas"><i class="fa-solid fa-toolbox"></i> Ver herramientas</a></div>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="herramientas" class="stack-section">
+    <div class="section-title-container"><p class="eyebrow">01 · ECOSISTEMA DE TRABAJO</p><h2 class="section-title">Aplicativos, frameworks y herramientas</h2><p class="section-subtitle">Cada recurso está explicado según el papel que cumple en mis prácticas y en el desarrollo del portafolio.</p></div>
+    <div class="tool-groups"><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-pen-ruler"></i><h3>Edición y documentación</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>Visual Studio Code</h4><span>Editor de código</span></div><p>Editor principal para escribir, organizar y depurar los archivos del portafolio y de los laboratorios.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>GitHub</h4><span>Control y colaboración</span></div><p>Repositorio remoto donde guardo el código, las evidencias y el historial de cambios.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Markdown</h4><span>Documentación</span></div><p>Formato utilizado para documentar proyectos, instrucciones y reflexiones de cada práctica.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Microsoft Teams</h4><span>Comunicación académica</span></div><p>Plataforma de comunicación, clases y entrega de actividades del curso.</p></article></div></article><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-palette"></i><h3>Frontend y estilos</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>HTML5</h4><span>Lenguaje de marcado</span></div><p>Define la estructura semántica de las páginas mediante encabezados, secciones, enlaces, imágenes y formularios.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>XML</h4><span>Lenguaje de marcado</span></div><p>Permite comprender la organización de datos estructurados y la relación con los estándares web.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>CSS3</h4><span>Hoja de estilos</span></div><p>Controla colores, tipografías, espaciado, animaciones y la presentación visual del sitio.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Flexbox y Grid</h4><span>Sistemas de layout</span></div><p>Construyen layouts flexibles y responsivos que se adaptan a diferentes tamaños de pantalla.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Bootstrap 5</h4><span>Framework CSS</span></div><p>Acelera la creación de componentes responsivos usando su sistema de grid y clases utilitarias.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Tailwind CSS</h4><span>Framework CSS</span></div><p>Permite diseñar interfaces desde clases utilitarias y controlar con precisión el estilo.</p></article></div></article><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-js"></i><h3>JavaScript y UI</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>JavaScript</h4><span>Lenguaje de programación</span></div><p>Añade lógica, eventos, validaciones, interacción y comportamiento dinámico al navegador.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>TypeScript</h4><span>Superset de JavaScript</span></div><p>Aporta tipado estático y herramientas de mantenimiento para proyectos JavaScript más grandes.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>DOM API</h4><span>API del navegador</span></div><p>Permite leer y modificar elementos HTML, atributos, estilos y contenido desde el navegador.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Canvas API</h4><span>API gráfica</span></div><p>Dibuja gráficos y animaciones en un lienzo HTML usando JavaScript y requestAnimationFrame.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>React</h4><span>Framework/biblioteca UI</span></div><p>Organiza la interfaz en componentes reutilizables y administra el renderizado del lado cliente.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>JSX</h4><span>Sintaxis de React</span></div><p>Combina la estructura visual de una interfaz con la lógica de los componentes React.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>React Router</h4><span>Enrutamiento</span></div><p>Gestiona rutas y navegación entre vistas dentro de una aplicación SPA.</p></article></div></article><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-server"></i><h3>Datos y backend</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>Axios</h4><span>Cliente HTTP</span></div><p>Realiza solicitudes HTTP y facilita el consumo de APIs desde aplicaciones frontend.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>REST APIs</h4><span>Arquitectura de servicios</span></div><p>Define endpoints para intercambiar datos entre el frontend y los servicios del servidor.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>PHP</h4><span>Lenguaje backend</span></div><p>Permite crear páginas y servicios ejecutados en el servidor como parte de la introducción al backend.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>JSP</h4><span>Tecnología backend</span></div><p>Tecnología basada en Java para generar contenido dinámico desde el servidor web.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Python</h4><span>Lenguaje backend</span></div><p>Lenguaje utilizado para lógica de servidor, automatización y construcción de aplicaciones.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Django</h4><span>Framework backend</span></div><p>Framework Python con estructura MTV para URLs, vistas, plantillas, modelos y administración.</p></article></div></article><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-cloud-arrow-up"></i><h3>Arquitectura y despliegue</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>Git</h4><span>Control de versiones</span></div><p>Registra versiones, ramas y cambios para trabajar de forma segura y recuperar avances.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>GitHub Pages</h4><span>Hosting estático</span></div><p>Publica el sitio estático del portafolio directamente desde el repositorio.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Docker</h4><span>Contenedores</span></div><p>Empaqueta aplicaciones y dependencias en contenedores reproducibles.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Kubernetes</h4><span>Orquestación</span></div><p>Orquesta contenedores para facilitar escalado, disponibilidad y administración de servicios.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Postman</h4><span>Pruebas de API</span></div><p>Prueba endpoints, métodos HTTP, parámetros, respuestas y errores de las APIs.</p></article></div></article><article class="tool-group"><div class="tool-group-title"><i class="fa-solid fa-shield-halved"></i><h3>Calidad y recursos</h3></div><div class="tool-list"><article class="tool-detail"><div class="tool-detail-head"><h4>SEO</h4><span>Optimización</span></div><p>Mejora la estructura y los metadatos para que las páginas sean comprensibles para buscadores.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>W3C Validator</h4><span>Validación</span></div><p>Comprueba que el marcado HTML cumpla las reglas del estándar.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>WAVE</h4><span>Accesibilidad</span></div><p>Ayuda a detectar problemas de accesibilidad y contraste en la interfaz.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Lighthouse</h4><span>Auditoría</span></div><p>Audita rendimiento, accesibilidad, buenas prácticas y SEO del sitio publicado.</p></article><article class="tool-detail"><div class="tool-detail-head"><h4>Font Awesome</h4><span>Recursos visuales</span></div><p>Proporciona iconos visuales para reforzar botones, títulos y acciones de navegación.</p></article></div></article></div>
+  </section>
+</main>
+<footer class="main-footer"><p>&copy; 2026 Mario Coca Huari · Portafolio educativo de Desarrollo de Aplicaciones Web</p></footer>
 </body>
 </html>
